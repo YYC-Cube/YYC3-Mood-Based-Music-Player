@@ -1,0 +1,10 @@
+{
+  "title": "Mood-Based Music Player UI",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
