@@ -22,6 +22,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-73%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 心情驱动音乐播放器 UI：赛博霓虹风格的心情环（MoodRing）、心情过渡动效、正在播放、心情混合器与时间线。基于 React 19 + motion + Vite 8 + Tailwind CSS 4 的纯浏览器 UI 原型。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
