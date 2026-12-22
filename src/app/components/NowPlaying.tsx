@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence, type Variants } from 'motion/react';
 import { Play, Pause, SkipBack, SkipForward, ArrowLeft, Heart, Share, MoreHorizontal } from 'lucide-react';
 import { NeumorphicButton } from './NeumorphicButton';
 import { Mood } from './MoodRing';
@@ -43,7 +43,7 @@ export function NowPlaying({ mood, onBack }: NowPlayingProps) {
     return `${mins}:${secs.toString().padStart(2, '0')}`;
   };
 
-  const visualizerVariants = {
+  const visualizerVariants: Variants = {
     playing: {
       scale: [1, 1.1, 0.9, 1.05, 1],
       rotate: [0, 5, -5, 2, 0],
@@ -59,7 +59,7 @@ export function NowPlaying({ mood, onBack }: NowPlayingProps) {
     }
   };
 
-  const waveVariants = {
+  const waveVariants: Variants = {
     playing: {
       pathLength: [0, 1, 0],
       opacity: [0.3, 1, 0.3],
