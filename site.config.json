@@ -1,10 +1,15 @@
 {
-  "title": "Mood-Based Music Player UI",
+  "title": "YYC³ 心情音乐播放器",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "description": "根据心情推荐与播放音乐的沉浸式播放器界面。",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
