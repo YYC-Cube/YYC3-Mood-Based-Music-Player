@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-mood-based-music-player", "ai-family", "coverage-gated", "mood", "music-app", "music-player", "playlist", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite --config vite.figma.config.ts",
     "build": "vite build --config vite.figma.config.ts",
