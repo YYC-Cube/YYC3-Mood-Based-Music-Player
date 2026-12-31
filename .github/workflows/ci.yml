@@ -43,6 +43,7 @@ jobs:
         run: pnpm run build
 
       - name: Upload build artifact
+        if: github.server_url == 'https://github.com'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: dist
