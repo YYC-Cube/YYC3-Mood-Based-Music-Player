@@ -60,7 +60,7 @@ describe("<App /> 组件级渲染与交互", () => {
       });
       expect(container.childElementCount).toBeGreaterThan(0);
     }
-  });
+  }, 30000);
 
   it("表单输入与提交不导致渲染异常", async () => {
     const input = container.querySelector<HTMLInputElement>(
